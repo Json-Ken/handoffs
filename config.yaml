@@ -1,0 +1,20 @@
+simulation:
+  sim_time: 60
+  mobile_speed: 2.0
+  soft_handoff: True
+  thresholds:
+    soft: -80
+    hard: -90
+
+base_stations:
+  - x: 0
+    y: 0
+  - x: 50
+    y: 0
+  - x: 100
+    y: 0
+
+animation:
+  interval: 500
+  x_axis_limit: 150
+  y_axis_limit: 10
